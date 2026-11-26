@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "2026-11-26",
+  "activeSeason": "s2",
+  "seasons": [
+    {"id": "s2", "name": "入画奇航", "gameVersion": "4.7", "startDate": "2026-11-11", "endDate": null}
+  ],
+  "categories": [
+    {"id":"mechanic","name":"玩法与经济","group":"规则与进度","description":"解锁、站位、金币、商店、位面与博弈模式"},
+    {"id":"character","name":"员工与角色","group":"阵容图鉴","description":"前台、后台、费用、羁绊与推荐装备"},
+    {"id":"empowerment","name":"角色赋能","group":"阵容图鉴","description":"角色的局内技能改动与赋能"},
+    {"id":"star","name":"升星与星魂","group":"阵容图鉴","description":"合成规则、升星属性、星魂和独立星级效果"},
+    {"id":"bond","name":"羁绊","group":"阵容图鉴","description":"阵营、流派与特殊羁绊的成员和分档效果"},
+    {"id":"equipment","name":"装备","group":"经营与构筑","description":"简易、进阶、徽章、特权等装备及合成路线"},
+    {"id":"strategy","name":"投资策略","group":"经营与构筑","description":"按稀有度查找局内投资强化"},
+    {"id":"environment","name":"投资环境","group":"经营与构筑","description":"开局施加的普通及特殊全局规则"},
+    {"id":"companion","name":"奇遇伙伴","group":"赛季机制","description":"伙伴、触发位面与奇遇效果"},
+    {"id":"aura","name":"主角光环","group":"赛季机制","description":"员工专属强化、羁绊强化与资源供给"},
+    {"id":"rival","name":"竞争对手","group":"赛季机制","description":"对手、编队、首领和遭遇机制"},
+    {"id":"talent","name":"优势与特殊天赋","group":"规则与进度","description":"永久优势、赛季优势、附加机制与旧称索引"},
+    {"id":"rank","name":"职级与难度","group":"规则与进度","description":"分段、职级效果、环境解锁与结算"},
+    {"id":"reward","name":"奖励与挑战","group":"规则与进度","description":"积分、晋升、羁绊链路、图鉴与赛季奖励"},
+    {"id":"mission","name":"任务与成就","group":"规则与进度","description":"入门任务、相关成就与收集"},
+    {"id":"patch","name":"更新记录","group":"规则与进度","description":"版本上线、调整公告与已知问题"}
+  ]
+}

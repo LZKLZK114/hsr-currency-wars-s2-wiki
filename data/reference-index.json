@@ -1,0 +1,4126 @@
+[
+  {
+    "id": "s2:aura:蚁群效应",
+    "name": "蚁群效应",
+    "summary": "每名 1 费上阵员工贡献 45% 前后台强度，三星 1 费贡献加倍。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L492"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:一瞬提拔",
+    "name": "一瞬提拔",
+    "summary": "1 费主角进战前临时升一星，最高四星。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L493"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:双数跃迁",
+    "name": "双数跃迁",
+    "summary": "2 费主角进战临时变三星。正常合成三星后重新选择光环。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L494"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:三项冠军",
+    "name": "三项冠军",
+    "summary": "三星、三费和三件装备各给 10% 增伤与 8% 幸运一击伤害，三个条件齐备时总收益翻倍。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L495"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:五冕之王",
+    "name": "五冕之王",
+    "summary": "幸运一击率和伤害各加 30%，5 费主角加成翻倍。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L496"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:光环辐射",
+    "name": "光环辐射",
+    "summary": "同羁绊员工分享 20% 幸运一击率，人数到 5 时还有额外 10%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L497"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:集气勇者",
+    "name": "集气勇者",
+    "summary": "每名与主角共享羁绊的员工为主角提供 15% 前后台强度。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L498"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:天可汗",
+    "name": "天可汗",
+    "summary": "主角基础增加 20% 前后台强度。每激活一个非独立羁绊，全队加 3%，主角额外获得双倍队伍增益。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L499"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:全阶共鸣",
+    "name": "全阶共鸣",
+    "summary": "前后台强度 +70%。同时部署 1 至 5 费员工时，主角另有 35% 幸运一击率。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L500"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:刷新视界",
+    "name": "刷新视界",
+    "summary": "主角上节点参战后可获得一次免金币刷新。每次刷新使团队增加 1% 前后台强度。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L501"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:社交达人",
+    "name": "社交达人",
+    "summary": "隔一次商店刷新至少出现一名与主角有共同羁绊的其他员工。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L502"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:领猎人",
+    "name": "领猎人",
+    "summary": "完美通关奖励两名与主角同费的随机员工。失败后重新选光环。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L503"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:刷新视界·进阶",
+    "name": "刷新视界·进阶",
+    "summary": "按参战情况发放免费刷新。每次刷新全队前后台强度增加 1.5%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L504"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:与死神赛跑",
+    "name": "与死神赛跑",
+    "summary": "队伍每损失 10 生命，主角提高 8% 速度增幅，全队增加 4% 增伤与免伤。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L505"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:囤金勇者",
+    "name": "囤金勇者",
+    "summary": "最多按手中 60 金币计算，每币提供主角 2% 前后台强度，另有固定 20% 增伤。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L506"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:未来增援",
+    "name": "未来增援",
+    "summary": "让主角以二星形态进入商店的随机候选。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L507"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:炼金术",
+    "name": "炼金术",
+    "summary": "即刻付 20 金币，过 3 个节点返 40 金币并增加主角前后台强度 80%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L508"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:狂热连胜",
+    "name": "狂热连胜",
+    "summary": "每次完美胜利获得 1 层势不可挡，每层 +25% 前后台强度和 +5% 速度增幅。未完美通关时层数折半。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L509"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:全勤底薪",
+    "name": "全勤底薪",
+    "summary": "主角参加前一战后，下个节点获得 2 金币。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L510"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:纳米改件",
+    "name": "纳米改件",
+    "summary": "主角的一件进阶装备在战斗中临时享受对应特权装备效果。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L511"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:邀请函",
+    "name": "邀请函",
+    "summary": "随机获得主角现有羁绊之一的星徽。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L512"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:信心激励",
+    "name": "信心激励",
+    "summary": "主角给友方施放技能后，目标获得 70% 前台强度和 20% 免伤，持续两个回合。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L513"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:飞速进场",
+    "name": "飞速进场",
+    "summary": "开战即可释放主角终结技，全队获得 15% 增伤。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L514"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:刀具收藏家",
+    "name": "刀具收藏家",
+    "summary": "为主角配置锁定的碎星斩舰刀改件，队伍每件折叠小刀额外贡献 10% 前台强度。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L515"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:枪炮收藏家",
+    "name": "枪炮收藏家",
+    "summary": "为主角配置锁定的天基轨道炮改件，队伍每件和平手枪额外贡献 10% 后台强度。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L516"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:战技点奖池",
+    "name": "战技点奖池",
+    "summary": "主角装上锁定的战技点奖券，可在消耗战技点时触发随机奖励。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L517"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:终结火铳",
+    "name": "终结火铳",
+    "summary": "终结技触发随机火球，起始 5 枚，后续施放增加 1 枚；每枚系数为攻击力的 500%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L518"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:渐冻寒潮",
+    "name": "渐冻寒潮",
+    "summary": "主角累计持续伤害达到基础伤害的 1,000% 触发全敌分摊冰伤，起始系数 600%。每次触发后阈值和伤害分别增加 500% 与 300%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L519"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:疾行派对客",
+    "name": "疾行派对客",
+    "summary": "主角速度增幅 +25%，阿哈时刻开始获得 50 笑点。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L520"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:追忆回唤者",
+    "name": "追忆回唤者",
+    "summary": "主角初始前后台强度 +50%，每次召唤忆灵后，主角和忆灵再增加 20%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L521"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:伤痕击破者",
+    "name": "伤痕击破者",
+    "summary": "击破效率 +40%，每次触发击破提升 4% 击破伤害增幅，上限 20 层。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L522"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:乱披风拳法",
+    "name": "乱披风拳法",
+    "summary": "普攻时连击率 +10%。普攻后可叠加 8% 速度增幅和伤害增幅，最多 99 层；自动作战优先普攻。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L523"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:毒药专家",
+    "name": "毒药专家",
+    "summary": "主角施加负面状态时附加解构，目标受伤后再吃一次 32% 原伤害的真实伤害。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L524"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:遇强则强",
+    "name": "遇强则强",
+    "summary": "每 10 点敌方难度增加 5% 前后台强度，在难度 60、120、160 触发翻倍档。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L525"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:前台专家",
+    "name": "前台专家",
+    "summary": "固定增加 40% 前台强度，进战还按前台强度的提升比例再加 40%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L526"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:后台专家",
+    "name": "后台专家",
+    "summary": "固定增加 40% 后台强度，进战还按后台强度的提升比例再加 40%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L527"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:花团锦簇",
+    "name": "花团锦簇",
+    "summary": "生命增幅固定 +40%，主角每带一件生命之花再加 15%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L528"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:如履添翼",
+    "name": "如履添翼",
+    "summary": "速度增幅固定 +30%，主角每带一件轮滑鞋再加 10%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L529"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:重甲护卫",
+    "name": "重甲护卫",
+    "summary": "全队免伤 +15%，主角每带一件量产型装甲使全队再加 6%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L530"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:天才医师",
+    "name": "天才医师",
+    "summary": "主角的治疗和护盾强度各加 40%，队伍生命增幅 +20%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L531"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:守阵者",
+    "name": "守阵者",
+    "summary": "治疗和护盾强度均 +20%；主角在前台时分担前台员工所受伤害的 30%，致命一击免除行动值惩罚。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L532"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:速度专家",
+    "name": "速度专家",
+    "summary": "基础速度增幅 +20%，再按原有速度增幅的 40% 加成。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L533"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:薪火相传",
+    "name": "薪火相传",
+    "summary": "主角普通输出压至 1 点，真实伤害例外。主角每 1 金币价值使前后台一号位对应强度增加 10%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L534"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:强化激素",
+    "name": "强化激素",
+    "summary": "主角为队友拉条后，受到拉条的员工获得 40% 增伤。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L535"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:普攻精英",
+    "name": "普攻精英",
+    "summary": "通用增伤 +30%，普攻增伤再加 50%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L536"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:战技精英",
+    "name": "战技精英",
+    "summary": "通用增伤 +30%，战技增伤再加 50%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L537"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:终结精英",
+    "name": "终结精英",
+    "summary": "通用增伤 +30%，终结技增伤再加 50%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L538"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:收割者",
+    "name": "收割者",
+    "summary": "攻击后斩杀生命不足 12% 的敌人，另有 12% 增伤。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L539"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:星狩誓言",
+    "name": "星狩誓言",
+    "summary": "获得同名特殊羁绊。其他员工可按星级提供增伤和速度，基础 5%，二至四星为 2、4、8 倍。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L540"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:星狩誓言",
+        "type": "提供羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:aura:黑洞引力",
+    "name": "黑洞引力",
+    "summary": "主角开终结技后战斗倒计时延长 10 行动值，每场最多 3 次。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L541"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:双数成阵",
+    "name": "双数成阵",
+    "summary": "2 费主角增加 30% 增伤，场上 2 费员工每星贡献 20% 前后台强度。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L542"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:意志传承",
+    "name": "意志传承",
+    "summary": "把主角换为同星但高一费的员工，新员工接手光环。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L543"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:富翁的梦泡",
+    "name": "富翁的梦泡",
+    "summary": "利息上限变为 8。每点利息有 15% 概率给一次免费刷新，每持有 1 金币贡献 1% 前后台强度。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L544"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:闭关",
+    "name": "闭关",
+    "summary": "主角暂时退到备战席，按费用等待若干节点后返回三星。期间不能出售或派遣同名员工，特殊星级员工无效。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L545"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:靴履收藏家",
+    "name": "靴履收藏家",
+    "summary": "主角装备锁定的反重力皮靴改件，队伍每件轮滑鞋贡献 5% 速度增幅。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L546"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:逐日",
+    "name": "逐日",
+    "summary": "主角每行动 7 次获得 100% 行动提前。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L547"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:枯海行者",
+    "name": "枯海行者",
+    "summary": "主角失去能量回复，换取 70% 前后台强度与 35% 增伤。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L548"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:心灵激励师",
+    "name": "心灵激励师",
+    "summary": "速度增幅 +20%；主角每行动一次全队增加 3% 增伤，最多 99 层。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L549"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:四维狂潮",
+    "name": "四维狂潮",
+    "summary": "获得同名羁绊。4 费主角每节点获一份四费聘用书，并强化五项战斗属性 15%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L550"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:四维狂潮",
+        "type": "提供羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:aura:闪耀蓝星",
+    "name": "闪耀蓝星",
+    "summary": "持有闪耀蓝星获得 15% 前后台强度与 5% 速度增幅。过节点会传给另一员工，收益随持有者层数变化。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L551"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:替罪羊",
+    "name": "替罪羊",
+    "summary": "战败后出售主角，把本场按胜利结算，再选光环。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L552"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:幸运勇者",
+    "name": "幸运勇者",
+    "summary": "幸运一击率 +20%，进战按幸运一击率补同等的幸运一击伤害。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L553"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:灵魂打击者",
+    "name": "灵魂打击者",
+    "summary": "造成伤害时额外结算一次 50% 原伤害的真实伤害。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L554"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:风眼骑士",
+    "name": "风眼骑士",
+    "summary": "速度增幅 +120%；每回合起始受到最大生命 60% 的固定风属性附加伤害。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L555"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:命定主角",
+    "name": "命定主角",
+    "summary": "主角对可获取星徽的羁绊按两名员工计数。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L556"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:仰卧起坐",
+    "name": "仰卧起坐",
+    "summary": "主角生命跌破 30% 时回满、激活终结技并获额外回合，叠加 30% 增伤。每场至多三次。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L557"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:战场学者",
+    "name": "战场学者",
+    "summary": "主角上节点参与战斗时在新节点得 2 经验。每级商店等级贡献全队 6% 前后台强度。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L558"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:战场学者·精英",
+    "name": "战场学者·精英",
+    "summary": "主角上节点参与战斗时在新节点得 4 经验。每级商店等级贡献全队 6% 前后台强度。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L559"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:自我拷贝",
+    "name": "自我拷贝",
+    "summary": "每隔与主角费用相同数量的新节点，获得一个主角复制。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L560"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:高傲巨人",
+    "name": "高傲巨人",
+    "summary": "主角伤害翻倍，但占两个人口。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L561"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:共生战衣",
+    "name": "共生战衣",
+    "summary": "替换主角的全部装备为锁定的推荐装备。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L562"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:脆弱杀手",
+    "name": "脆弱杀手",
+    "summary": "主角攻击施加脆弱，敌人受伤提高 40%；全队打虚弱目标额外增伤 20%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L563"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:虚弱猎手",
+    "name": "虚弱猎手",
+    "summary": "主角使敌方陷入虚弱，敌方减伤幅度按每费 7% 计；脆弱目标受伤加成同样按费用计算。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L564"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:天选幸运儿",
+    "name": "天选幸运儿",
+    "summary": "主角幸运一击率增加 45%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L565"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:涡轮增压",
+    "name": "涡轮增压",
+    "summary": "速度增幅 +20%。进战按每 100 速度附加 6% 前后台强度。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L566"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:从师",
+    "name": "从师",
+    "summary": "获得特殊羁绊从师，并可借用师父的非独立羁绊效果。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L567"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:从师",
+        "type": "提供羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:aura:连携追击",
+    "name": "连携追击",
+    "summary": "追击员工行动后有 15% 概率行动提前 100%，且 KO 积累翻倍。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L568"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:连携追击",
+        "type": "提供羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:aura:弑君王储",
+    "name": "弑君王储",
+    "summary": "常规提升 35% 幸运一击伤害，遭遇与首领节点再加 35%。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L569"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:自我拷贝·过载",
+    "name": "自我拷贝·过载",
+    "summary": "按费用对应节点数定期复制主角。取得该员工时另有 30% 概率额外获取一份。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L570"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:苦战寻宝",
+    "name": "苦战寻宝",
+    "summary": "治疗和护盾强度 +20%，遭遇节点多结算一份奖励。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L571"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:aura:救世主",
+    "name": "救世主",
+    "summary": "主角让出原羁绊，获得前台已激活的非独立羁绊效果。该效果不增加羁绊人数。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L572"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:救世主",
+        "type": "提供羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:aura:社交大师",
+    "name": "社交大师",
+    "summary": "每刷新两次出现另一名同羁绊员工，且每名场上同羁绊员工增加主角 7% 增伤。",
+    "properties": {
+      "类型": "主角光环"
+    },
+    "sources": [
+      {
+        "sourceId": "bw-aura",
+        "locator": "表行 L573"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:仙舟舰队星徽",
+    "name": "仙舟舰队星徽",
+    "summary": "发放组合：仙舟舰队星徽、桂乃芬。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "仙舟舰队星徽",
+        "桂乃芬"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L880"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L880"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:仙舟舰队",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:奇兽花园星徽",
+    "name": "奇兽花园星徽",
+    "summary": "发放组合：奇兽花园星徽、那刻夏。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "奇兽花园星徽",
+        "那刻夏"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L881"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L881"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:奇兽花园",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:幻月游戏星徽",
+    "name": "幻月游戏星徽",
+    "summary": "发放组合：幻月游戏星徽、火花。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "幻月游戏星徽",
+        "火花"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L882"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L882"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:幻月游戏",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:星间旅人星徽",
+    "name": "星间旅人星徽",
+    "summary": "发放组合：星间旅人星徽、忘归人。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "星间旅人星徽",
+        "忘归人"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L883"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L883"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:星间旅人",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:开拓银轨星徽",
+    "name": "开拓银轨星徽",
+    "summary": "发放组合：开拓银轨星徽、瓦尔特。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "开拓银轨星徽",
+        "瓦尔特"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L884"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L884"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:开拓银轨",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:星核猎手星徽",
+    "name": "星核猎手星徽",
+    "summary": "发放组合：星核猎手星徽、流萤。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "星核猎手星徽",
+        "流萤"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L885"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L885"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:星核猎手",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:小小巨人星徽",
+    "name": "小小巨人星徽",
+    "summary": "发放组合：小小巨人星徽、刻律德菈。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "小小巨人星徽",
+        "刻律德菈"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L886"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L886"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:小小巨人",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:梦境交织星徽",
+    "name": "梦境交织星徽",
+    "summary": "发放组合：梦境交织星徽、黑天鹅。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "梦境交织星徽",
+        "黑天鹅"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L887"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L887"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:梦境交织",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:黄金大饭店星徽",
+    "name": "黄金大饭店星徽",
+    "summary": "发放组合：黄金大饭店星徽、万敌。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "黄金大饭店星徽",
+        "万敌"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L888"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L888"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:黄金大饭店",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:追击星徽",
+    "name": "追击星徽",
+    "summary": "发放组合：追击星徽、托帕&账账。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "追击星徽",
+        "托帕&账账"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L889"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L889"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:追击",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:持续伤害星徽",
+    "name": "持续伤害星徽",
+    "summary": "发放组合：持续伤害星徽、桂乃芬。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "持续伤害星徽",
+        "桂乃芬"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L890"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L890"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:持续伤害",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:群攻星徽",
+    "name": "群攻星徽",
+    "summary": "发放组合：群攻星徽、瓦尔特。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "群攻星徽",
+        "瓦尔特"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L891"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L891"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:群攻",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:连击星徽",
+    "name": "连击星徽",
+    "summary": "发放组合：连击星徽、那刻夏。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "连击星徽",
+        "那刻夏"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L892"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L892"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:连击",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:击破星徽",
+    "name": "击破星徽",
+    "summary": "发放组合：击破星徽、忘归人。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "击破星徽",
+        "忘归人"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L893"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L893"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:击破",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:召唤星徽",
+    "name": "召唤星徽",
+    "summary": "发放组合：召唤星徽、景元。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "召唤星徽",
+        "景元"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L894"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L894"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:召唤",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:欢愉星徽",
+    "name": "欢愉星徽",
+    "summary": "发放组合：欢愉星徽、火花。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "欢愉星徽",
+        "火花"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L895"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L895"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:欢愉",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:反击星徽",
+    "name": "反击星徽",
+    "summary": "发放组合：反击星徽、云璃。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "反击星徽",
+        "云璃"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L896"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L896"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:反击",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:能量星徽",
+    "name": "能量星徽",
+    "summary": "发放组合：能量星徽、绯英。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "能量星徽",
+        "绯英"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L897"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L897"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:能量",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:治疗星徽",
+    "name": "治疗星徽",
+    "summary": "发放组合：治疗星徽、灵砂。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "治疗星徽",
+        "灵砂"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L898"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L898"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:治疗",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:守护星徽",
+    "name": "守护星徽",
+    "summary": "发放组合：守护星徽、真珠。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "守护星徽",
+        "真珠"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L899"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L899"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:守护",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:仙舟舰队星徽套组",
+    "name": "仙舟舰队星徽套组",
+    "summary": "发放组合：仙舟舰队星徽、桂乃芬、星航履。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "仙舟舰队星徽",
+        "桂乃芬",
+        "星航履"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L900"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L900"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:仙舟舰队",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:奇兽花园星徽套组",
+    "name": "奇兽花园星徽套组",
+    "summary": "发放组合：奇兽花园星徽、那刻夏、高周波电锯。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "奇兽花园星徽",
+        "那刻夏",
+        "高周波电锯"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L901"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L901"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:奇兽花园",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:幻月游戏星徽套组",
+    "name": "幻月游戏星徽套组",
+    "summary": "发放组合：幻月游戏星徽、火花、高周波电锯。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "幻月游戏星徽",
+        "火花",
+        "高周波电锯"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L902"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L902"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:幻月游戏",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:星间旅人星徽套组",
+    "name": "星间旅人星徽套组",
+    "summary": "发放组合：星间旅人星徽、忘归人、虫洞掘进钻头。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "星间旅人星徽",
+        "忘归人",
+        "虫洞掘进钻头"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L903"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L903"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:星间旅人",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:开拓银轨星徽套组",
+    "name": "开拓银轨星徽套组",
+    "summary": "发放组合：开拓银轨星徽、瓦尔特、高周波电锯。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "开拓银轨星徽",
+        "瓦尔特",
+        "高周波电锯"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L904"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L904"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:开拓银轨",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:星核猎手星徽套组",
+    "name": "星核猎手星徽套组",
+    "summary": "发放组合：星核猎手星徽、流萤、虫洞掘进钻头。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "星核猎手星徽",
+        "流萤",
+        "虫洞掘进钻头"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L905"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L905"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:星核猎手",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:小小巨人星徽套组",
+    "name": "小小巨人星徽套组",
+    "summary": "发放组合：小小巨人星徽、刻律德菈、信心注入器。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "小小巨人星徽",
+        "刻律德菈",
+        "信心注入器"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L906"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L906"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:小小巨人",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:梦境交织星徽套组",
+    "name": "梦境交织星徽套组",
+    "summary": "发放组合：梦境交织星徽、黑天鹅、光速螺旋桨。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "梦境交织星徽",
+        "黑天鹅",
+        "光速螺旋桨"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L907"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L907"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:梦境交织",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:黄金大饭店星徽套组",
+    "name": "黄金大饭店星徽套组",
+    "summary": "发放组合：黄金大饭店星徽、万敌、反重力皮靴。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "黄金大饭店星徽",
+        "万敌",
+        "反重力皮靴"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L908"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L908"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:黄金大饭店",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:追击星徽套组",
+    "name": "追击星徽套组",
+    "summary": "发放组合：追击星徽、托帕&账账、反卫星狙击枪。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "追击星徽",
+        "托帕&账账",
+        "反卫星狙击枪"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L909"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L909"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:追击",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:持续伤害星徽套组",
+    "name": "持续伤害星徽套组",
+    "summary": "发放组合：持续伤害星徽、桂乃芬、星航履。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "持续伤害星徽",
+        "桂乃芬",
+        "星航履"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L910"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L910"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:持续伤害",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:群攻星徽套组",
+    "name": "群攻星徽套组",
+    "summary": "发放组合：群攻星徽、瓦尔特、高周波电锯。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "群攻星徽",
+        "瓦尔特",
+        "高周波电锯"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L911"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L911"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:群攻",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:连击星徽套组",
+    "name": "连击星徽套组",
+    "summary": "发放组合：连击星徽、那刻夏、高周波电锯。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "连击星徽",
+        "那刻夏",
+        "高周波电锯"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L912"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L912"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:连击",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:击破星徽套组",
+    "name": "击破星徽套组",
+    "summary": "发放组合：击破星徽、忘归人、虫洞掘进钻头。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "击破星徽",
+        "忘归人",
+        "虫洞掘进钻头"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L913"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L913"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:击破",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:召唤星徽套组",
+    "name": "召唤星徽套组",
+    "summary": "发放组合：召唤星徽、景元、高周波电锯。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "召唤星徽",
+        "景元",
+        "高周波电锯"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L914"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L914"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:召唤",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:欢愉星徽套组",
+    "name": "欢愉星徽套组",
+    "summary": "发放组合：欢愉星徽、火花、高周波电锯。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "欢愉星徽",
+        "火花",
+        "高周波电锯"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L915"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L915"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:欢愉",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:反击星徽套组",
+    "name": "反击星徽套组",
+    "summary": "发放组合：反击星徽、云璃、高周波电锯。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "反击星徽",
+        "云璃",
+        "高周波电锯"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L916"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L916"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:反击",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:能量星徽套组",
+    "name": "能量星徽套组",
+    "summary": "发放组合：能量星徽、绯英、永动机。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "能量星徽",
+        "绯英",
+        "永动机"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L917"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L917"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:能量",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:治疗星徽套组",
+    "name": "治疗星徽套组",
+    "summary": "发放组合：治疗星徽、灵砂、生命之环。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "治疗星徽",
+        "灵砂",
+        "生命之环"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L918"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L918"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:治疗",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:守护星徽套组",
+    "name": "守护星徽套组",
+    "summary": "发放组合：守护星徽、真珠、生命之环。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "守护星徽",
+        "真珠",
+        "生命之环"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L919"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L919"
+      }
+    ],
+    "relations": [
+      {
+        "targetId": "s2:bond:守护",
+        "type": "对应羁绊"
+      }
+    ]
+  },
+  {
+    "id": "s2:strategy:双星馈赠",
+    "name": "双星馈赠",
+    "summary": "以已上阵的角色为依据给予星级资源，细则见图鉴表。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L920"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "2"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L920"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:人才大礼包",
+    "name": "人才大礼包",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L921"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "12",
+          "1",
+          "3"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L921"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:人才大礼包+",
+    "name": "人才大礼包+",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        2
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L922"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "18",
+          "1",
+          "4"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L922"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:人才大礼包++",
+    "name": "人才大礼包++",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L923"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "26",
+          "1",
+          "5"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L923"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:新人报到",
+    "name": "新人报到",
+    "summary": "每场战斗结算奖励一名 1 费或 2 费员工。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L924"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "2"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L924"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:换角开演",
+    "name": "换角开演",
+    "summary": "发放 1 次换主角机会及 10 次免费光环刷新。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        2
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": []
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L925"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "10"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L925"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:刷新连锁",
+    "name": "刷新连锁",
+    "summary": "每次刷光环得到 1 次商店免费刷新，立刻送 3 次光环刷新。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": []
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L926"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "3"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L926"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:刷新连锁+",
+    "name": "刷新连锁+",
+    "summary": "每次刷光环得到 1 次商店免费刷新，立刻送 6 次光环刷新。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        2
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": []
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L927"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "6"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L927"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:装备变现",
+    "name": "装备变现",
+    "summary": "允许出售符合条件的装备，立刻拿 2 个简易武装箱，每个位面开始再拿一件简易装备。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "简易武装箱"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L928"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "2",
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L928"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:装备变现+",
+    "name": "装备变现+",
+    "summary": "允许出售符合条件的装备，立刻拿 3 个简易武装箱，每个位面开始再拿一件简易装备。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        2
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "简易武装箱"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L930"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "3",
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L930"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:中坚接力",
+    "name": "中坚接力",
+    "summary": "即刻拿一名随机 3 费员工，进入下一个新节点时再拿一名。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        2
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L932"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "3"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L932"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:奇美成长记",
+    "name": "奇美成长记",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "那刻夏"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L933"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "2",
+          "6",
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L933"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:舰装焕新",
+    "name": "舰装焕新",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "简易武装箱"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L934"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "50%",
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L934"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:幻月集结",
+    "name": "幻月集结",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "简易武装箱"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L935"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "3"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L935"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:全速开拓",
+    "name": "全速开拓",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L936"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "60",
+          "200%"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L936"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:全速开拓+",
+    "name": "全速开拓+",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        2
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L937"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "80",
+          "240%"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L937"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:终结加演",
+    "name": "终结加演",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "光能电池"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L938"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "5"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L938"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:伙伴总动员",
+    "name": "伙伴总动员",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L939"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "12"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L939"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:愈挫愈烈",
+    "name": "愈挫愈烈",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": []
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L940"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "5%",
+          "99"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L940"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:片场解散",
+    "name": "片场解散",
+    "summary": "移除场上主角光环，按移除次数返还换主角机会。",
+    "properties": {
+      "稀有度": "银色",
+      "出现位面": [
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": []
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L941"
+      }
+    ],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:人脉网络",
+    "name": "人脉网络",
+    "summary": "取得 3 枚随机星徽和 4 金币。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L942"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "3",
+          "4"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L942"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:人脉网络+",
+    "name": "人脉网络+",
+    "summary": "取得 3 枚随机星徽、冶金炉和 4 金币。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        2
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "冶金炉"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L943"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "3",
+          "1",
+          "4"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L943"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:跨界礼包",
+    "name": "跨界礼包",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "红钻"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L944"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "3",
+          "5"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L944"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:扩张的代价",
+    "name": "扩张的代价",
+    "summary": "团队规模 +2、减伤 +4%，失利时扣除双倍小队生命。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": []
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L945"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "2",
+          "4%"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L945"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:扩编筹备",
+    "name": "扩编筹备",
+    "summary": "即刻拿随机星徽。经过 3 个新节点后拿一枚财富宝钻。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "财富宝钻"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L946"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "3"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L946"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:人脉进阶",
+    "name": "人脉进阶",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L947"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "2"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L947"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:投资升级",
+    "name": "投资升级",
+    "summary": "让下一次获得的投资策略品质上升一级。",
+    "properties": {
+      "稀有度": "银色",
+      "出现位面": [
+        1,
+        2
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L948"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L948"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:终身雇佣",
+    "name": "终身雇佣",
+    "summary": "参战的员工锁定在队伍，无法退回备战席或出售。每节点开头全队叠加 5% 生命增幅与前后台强度。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": []
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L949"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "5%"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L949"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:再议一次•金",
+    "name": "再议一次•金",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        2
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "简易武装箱"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L950"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "5"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L950"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:再议一次•彩",
+    "name": "再议一次•彩",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        2
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": [
+        "简易武装箱"
+      ]
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L951"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "3",
+          "4"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L951"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:分批扩招",
+    "name": "分批扩招",
+    "summary": "即刻获得 3 名随机 4 费员工，经过两个新节点和来到首领节点时各再拿 3 名。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L952"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "3",
+          "4",
+          "2"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L952"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:实习生培养计划",
+    "name": "实习生培养计划",
+    "summary": "给一份实习生投影仪，过 4 节点再给两份，同时 1 费员工前后台强度 +8%。",
+    "properties": {
+      "稀有度": "银色",
+      "出现位面": [
+        1,
+        2
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "实习生投影仪"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L953"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "1",
+          "4",
+          "2",
+          "8%"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L953"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:高端人才投资",
+    "name": "高端人才投资",
+    "summary": "过节点增加 2 经验，5 费员工同时获得 15% 前后台强度与伤害增幅。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L954"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "2",
+          "5",
+          "15%"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L954"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:独乐乐不如众乐乐",
+    "name": "独乐乐不如众乐乐",
+    "summary": "允许员工使用阿哈装备，装备售价 +2，获得三名随机欢愉员工。",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L955"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "2",
+          "3"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L955"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:超额幸运",
+    "name": "超额幸运",
+    "summary": "全队幸运一击率增加 12%。溢出 100% 的命中概率按 1 比 3 转化为幸运一击伤害。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L956"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "12%",
+          "100%",
+          "1%",
+          "3%"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L956"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:阿哈大悦",
+    "name": "阿哈大悦",
+    "summary": "欢愉激活后，阿哈获得 40% 增伤并改用可选装备模板，队伍另领一个简易武装箱。",
+    "properties": {
+      "稀有度": "金色",
+      "出现位面": [
+        1,
+        2,
+        3
+      ],
+      "来源范围": "S2 内容线索",
+      "相关角色或道具": [
+        "简易武装箱"
+      ]
+    },
+    "verification": "community",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L957"
+      }
+    ],
+    "facts": [
+      {
+        "label": "配置中的数值",
+        "value": [
+          "40%",
+          "1"
+        ],
+        "sourceId": "bw-strategy",
+        "locator": "表行 L957"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "s2:strategy:星徽大使叽米",
+    "name": "星徽大使叽米",
+    "properties": {
+      "稀有度": "棱彩",
+      "出现位面": [
+        2,
+        3
+      ],
+      "来源范围": "混季资料，S2 池待核",
+      "相关角色或道具": []
+    },
+    "verification": "pending",
+    "sources": [
+      {
+        "sourceId": "bw-strategy",
+        "locator": "表行 L958"
+      }
+    ],
+    "facts": [],
+    "relations": []
+  }
+]

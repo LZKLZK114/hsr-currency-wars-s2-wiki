@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="崩坏：星穹铁道货币战争第二赛季入画奇航的中文 Wiki 与结构化数据库。">
+  <title>入画奇航 · 货币战争 Wiki</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a href="#content" class="skip">跳到内容</a>
+  <header class="masthead">
+    <div class="top-inner">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✦</span><span>货币战争 <small>WIKI</small></span></a>
+      <nav aria-label="页面导航">
+        <a href="#home">赛季总览</a><a href="#entry/s2%3Amechanic%3A%E4%BC%A4%E5%AE%B3%E8%AE%A1%E7%AE%97">伤害计算</a><a href="#coverage">收录进度</a><a href="#sources">资料来源</a>
+      </nav>
+      <a class="data-link" href="api/v1/snapshot.json" download="currency-wars-s2.json">下载 JSON</a>
+    </div>
+  </header>
+  <div class="page-grid">
+    <aside class="sidebar" aria-label="图鉴目录">
+      <div class="sidebar-title">赛季图鉴</div>
+      <nav id="categories"></nav>
+    </aside>
+    <main id="content">
+      <div id="hero">
+        <div class="hero-art" aria-hidden="true"><i></i><i></i><i></i><b>✧</b><b>✦</b><b>✧</b></div>
+        <div class="hero-body">
+          <p class="season-marker">崩坏：星穹铁道 <span>／</span> 第 2 赛季</p>
+          <h1>入画奇航</h1>
+          <p>查询员工、羁绊、装备及赛季机制。</p>
+          <div class="hero-meta"><span id="version"></span><span id="snapshot"></span></div>
+        </div>
+      </div>
+      <form id="search" role="search" aria-label="搜索图鉴">
+        <label for="query"><span aria-hidden="true">⌕</span><span class="sr-only">名称、羁绊或效果</span></label>
+        <input id="query" type="search" placeholder="搜索名称、羁绊、装备或效果…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <div id="view" aria-live="polite"></div>
+      <noscript>请启用 JavaScript 以浏览图鉴。<a href="api/v1/snapshot.json">查看 JSON 数据</a></noscript>
+    </main>
+  </div>
+  <footer>货币战争 Wiki · 玩家资料库</footer>
+</body>
+</html>

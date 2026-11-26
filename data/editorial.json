@@ -1,0 +1,2769 @@
+{
+  "sources": [
+    {
+      "id": "bw-damage",
+      "title": "BWIKI · 货币战争伤害乘区",
+      "url": "https://wiki.biligame.com/sr/%E8%B4%A7%E5%B8%81%E6%88%98%E4%BA%89/%E4%BC%A4%E5%AE%B3%E4%B9%98%E5%8C%BA",
+      "kind": "community"
+    },
+    {
+      "id": "client-tutorial-equipped",
+      "title": "游戏内教程镜像 · 进阶装备",
+      "url": "https://hsr.gachabase.net/tutorials/currency-wars/100067/ascension-tips-equipment-advancement/release/4.0.0/14101151?lang=chs",
+      "kind": "community"
+    },
+    {
+      "id": "official-season",
+      "title": "HoYoLAB · 入画奇航赛季公告",
+      "url": "https://www.hoyolab.com/article/47271769",
+      "kind": "official",
+      "revision": null
+    },
+    {
+      "id": "official-cn",
+      "title": "米游社 · 入画奇航赛季说明",
+      "url": "https://www.miyoushe.com/wd/article/79258376",
+      "kind": "official",
+      "revision": null
+    },
+    {
+      "id": "official-patch",
+      "title": "HoYoLAB · 4.7 版本更新",
+      "url": "https://www.hoyolab.com/article/47394097",
+      "kind": "official",
+      "revision": null
+    },
+    {
+      "id": "official-portal",
+      "title": "HoYoverse · 入画奇航专题",
+      "url": "https://act.hoyolab.com/puzzle/hkrpg/pz_RlVztEGUpN/index.html",
+      "kind": "official",
+      "revision": null
+    },
+    {
+      "id": "official-data",
+      "title": "HoYoLAB · 官方赛季公告 JSON",
+      "url": "https://bbs-api-os.hoyolab.com/community/post/wapi/getPostFull?post_id=47271769",
+      "kind": "official",
+      "revision": null
+    },
+    {
+      "id": "official-show",
+      "title": "走近星穹 · 入画奇航特别节目",
+      "url": "https://www.bilibili.com/video/BV1ShWx6nEp8/",
+      "kind": "official",
+      "revision": null
+    },
+    {
+      "id": "bw-mission",
+      "title": "BWIKI · 入画奇航引导任务",
+      "url": "https://wiki.biligame.com/sr/%E8%B4%A7%E5%B8%81%E6%88%98%E4%BA%89%E2%80%A2%E5%85%A5%E7%94%BB%E5%A5%87%E8%88%AA%EF%BC%88%E4%BB%BB%E5%8A%A1%EF%BC%89",
+      "kind": "community",
+      "revision": null
+    },
+    {
+      "id": "bw-strategy",
+      "title": "BWIKI · 投资策略一览",
+      "url": "https://wiki.biligame.com/sr/%E6%8A%95%E8%B5%84%E7%AD%96%E7%95%A5%E4%B8%80%E8%A7%88",
+      "kind": "community",
+      "revision": "105859"
+    },
+    {
+      "id": "bw-aura",
+      "title": "BWIKI · 主角光环一览",
+      "url": "https://wiki.biligame.com/sr/%E4%B8%BB%E8%A7%92%E5%85%89%E7%8E%AF%E4%B8%80%E8%A7%88",
+      "kind": "community",
+      "revision": "107127"
+    },
+    {
+      "id": "patch-archive",
+      "title": "KQM · 游戏内 4.7 修复公告存档",
+      "url": "https://github.com/KQM-git/HSRNews#game-version-47-optimization-and-known-issues",
+      "kind": "community",
+      "revision": null
+    },
+    {
+      "id": "guide",
+      "title": "米游社 · 4.7 羁绊链路实战",
+      "url": "https://www.miyoushe.com/planet/article/79527042",
+      "kind": "community",
+      "revision": null
+    },
+    {
+      "id": "guide2",
+      "title": "米游社 · 4.7 羁绊链路组合攻略",
+      "url": "https://www.miyoushe.com/ys/article/79616739",
+      "kind": "community",
+      "revision": null
+    },
+    {
+      "id": "talent-client",
+      "title": "米游社 · 主角重选任务实测",
+      "url": "https://www.miyoushe.com/sr/accountCenter/postList?id=298427748",
+      "kind": "community",
+      "revision": null
+    },
+    {
+      "id": "guide-dot",
+      "title": "TapTap · 4.7 持续伤害阵容实战",
+      "url": "https://www.taptap.cn/moment/873978407107431822?group_id=311675",
+      "kind": "community",
+      "revision": null
+    },
+    {
+      "id": "official-portal-data",
+      "title": "HoYoverse · 入画奇航专题公开配置",
+      "url": "https://act.hoyoverse.com/puzzle/hkrpg/pz_RlVztEGUpN/config.551e7bdb.js",
+      "kind": "official",
+      "revision": "551e7bdb"
+    }
+  ],
+  "entries": [
+    {
+      "id": "s2:mechanic:伤害计算",
+      "name": "伤害计算",
+      "summary": "先依技能自己的公式得到一段伤害，再乘上适用的货币战争乘区。本页用普通直伤对比装备和羁绊收益，并单列持续伤害、击破与特殊结算。",
+      "properties": {"类型": "计算指南", "验证口径": "通用乘区沿用社区测算。4.7 员工、装备和羁绊数值采用对应赛季记录。"},
+      "sources": [{"sourceId": "bw-damage"}, {"sourceId": "client-tutorial-equipped"}],
+      "facts": [
+        {
+          "label": "单段原伤害",
+          "value": "先用技能倍率与对应属性算出底数，例如攻击力 × 战技倍率。生命、防御和基础伤害技能换用其指定底数。通常还要先结算常规增伤、暴击、防御、抗性、易伤、虚弱与减伤。计算器的「原伤害」填入这一步算好的单段伤害。",
+          "sourceId": "bw-damage"
+        },
+        {
+          "label": "前台与后台强度",
+          "value": "站在哪边就取哪一边的面板强度。给对应的基础强度乘上（1＋该强度的合计提高比例），再除以 100 得到伤害系数。基础前台强度 200、前台强度提高 20% 时，实际强度为 240，系数为 2.4。若已读取战斗面板上的最终强度，直接除以 100 即可。",
+          "sourceId": "bw-damage"
+        },
+        {
+          "label": "伤害增幅与独立伤害增幅",
+          "value": "符合本段伤害类型的增幅先在各自乘区内合计，再算（1＋伤害增幅）×（1＋独立伤害增幅）。例如适用的通用增幅 20% 和战技增幅 10% 合成 1.30 倍，额外的独立伤害增幅 10% 再乘 1.10。",
+          "sourceId": "bw-damage"
+        },
+        {
+          "label": "幸运一击",
+          "value": "触发时乘（1＋幸运一击伤害），未触发时乘 1。多次攻击的平均系数为 1＋实际触发概率 × 幸运一击伤害。暴击和幸运一击独立判定，可同时出现。若输入的原伤害已经含暴击期望，就只再乘幸运期望。",
+          "sourceId": "bw-damage"
+        },
+        {
+          "label": "角色与星魂补正",
+          "value": "社区测算还单列了角色与星魂补正。已知适用的补正可先相加，再按（1＋补正总额）相乘。如果该增益已经反映在原伤害或其他输入中，补正填 0%。",
+          "sourceId": "bw-damage"
+        },
+        {
+          "label": "原伤害比例",
+          "value": "道具若写造成原伤害的 115%，直接乘 1.15。碎星斩舰刀的前台强度加成计入强度乘区，然后再乘该装备的原伤害比例。",
+          "sourceId": "bw-damage"
+        },
+        {
+          "label": "持续伤害、击破与特殊伤害",
+          "value": "按通用资料，持续伤害、击破、超击破和直接按基础伤害结算的效果跳过幸运一击判定。追击的斩杀、角色或装备的真实伤害、欢愉技能和以目标生命为底数的效果，使用各自的触发与结算规则。工具中可关闭幸运乘区做受控对比。",
+          "sourceId": "bw-damage"
+        },
+        {
+          "label": "超过 100% 的幸运率",
+          "value": "计算器把普通判定的概率限制在 0% 至 100%。遇到「超额幸运」这类明确转换溢出幸运率的效果，应先按策略计算额外幸运一击伤害，再填入换算后的面板。",
+          "sourceId": "bw-strategy"
+        },
+        {
+          "label": "复算示例",
+          "value": "同一段原伤害 10,000，强度系数 2.4，伤害增幅 30%，独立增幅 10%，幸运率 50%、幸运伤害 120%。未触发值为 34,320，触发值为 75,504，平均为 54,912。",
+          "sourceId": "bw-damage"
+        },
+        {
+          "label": "实战差异",
+          "value": "同一个员工在前台与后台可能使用不同技能，也可能吃到不同队友加成。技能等级、目标抗防、特殊脚本、分段结算、持续效果快照与舍入会改变实战数字，S2 的完整服务端结算顺序仍待核。",
+          "sourceId": "bw-damage"
+        }
+      ],
+      "relations": [{"targetId": "s2:equipment:碎星斩舰刀", "type": "计算示例"}, {"targetId": "s2:strategy:超额幸运", "type": "溢出例外"}]
+    },
+    {
+      "id": "s2:patch:4.7 · 第二赛季开幕",
+      "name": "4.7 · 第二赛季开幕",
+      "summary": "2026 年 11 月 11 日更新后开放入画奇航。新机制、员工、羁绊、装备、策略与环境均在这次更新中上线或重做。",
+      "properties": {
+        "日期": "2026-11-11",
+        "游戏版本": "4.7",
+        "赛季名称": "入画奇航",
+        "口径": "国服简体中文资料为主"
+      },
+      "sources": [
+        {
+          "sourceId": "official-patch",
+          "locator": ""
+        },
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        },
+        {
+          "sourceId": "official-data",
+          "locator": ""
+        },
+        {
+          "sourceId": "official-portal",
+          "locator": ""
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ],
+      "verification": "official",
+      "facts": [
+        {
+          "label": "官方员工总数",
+          "value": 60,
+          "sourceId": "official-data"
+        },
+        {
+          "label": "官方羁绊总数",
+          "value": 29,
+          "sourceId": "official-data"
+        }
+      ]
+    },
+    {
+      "id": "s2:mechanic:参与条件与入口",
+      "name": "参与条件与入口",
+      "summary": "达到开拓等级 21 可参加。可通过终末视界提前体验，官方建议先完成匹诺康尼任务「异乡异客」。",
+      "properties": {
+        "最低开拓等级": 21,
+        "玩法入口": "按游戏内货币战争入口或引导任务进入"
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        }
+      ],
+      "verification": "official",
+      "facts": [
+        {
+          "label": "建议剧情",
+          "value": "匹诺康尼 · 异乡异客",
+          "sourceId": "official-season",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:mission:货币战争•入画奇航",
+          "type": "入门任务"
+        }
+      ]
+    },
+    {
+      "id": "s2:mechanic:前台、后台与备战席",
+      "name": "前台、后台与备战席",
+      "summary": "前台员工直接参与常规战斗，后台员工按各自的行动或触发条件提供支持。备战席存放未上阵的员工。",
+      "properties": {
+        "类型": "站位"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-start",
+          "locator": "全新角色玩法能力"
+        }
+      ],
+      "locator": "全新角色玩法能力"
+    },
+    {
+      "id": "s2:mechanic:金币、等级与团队规模",
+      "name": "金币、等级与团队规模",
+      "summary": "金币用于招聘、刷新和购买经验。升级扩大团队规模并改变商店费用分布。节点奖励、利息和连胜是常见局内资金来源。",
+      "properties": {
+        "类型": "经济"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-start",
+          "locator": "金币，等级与商店"
+        }
+      ],
+      "locator": "金币，等级与商店",
+      "relations": [
+        {
+          "targetId": "s2:mechanic:商店刷新概率",
+          "type": "概率"
+        }
+      ]
+    },
+    {
+      "id": "s2:mechanic:利息",
+      "name": "利息",
+      "summary": "4.7 社区实战以 50 金币作为常规吃满利息的存款线。投资策略和光环可改变上限或给出额外收益。",
+      "properties": {
+        "类型": "经济",
+        "常规满利息存款线": 50
+      },
+      "sources": [
+        {
+          "sourceId": "guide2",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:aura:富翁的梦泡",
+          "type": "改变利息"
+        }
+      ]
+    },
+    {
+      "id": "s2:mechanic:位面与节点",
+      "name": "位面与节点",
+      "summary": "赛季公告确认前两个位面各有一次首领战前的主角选择。公开图鉴还列有补给、遭遇、奖励和第三位面的策略窗口。",
+      "properties": {
+        "类型": "局内流程",
+        "位面": [
+          1,
+          2,
+          3
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        },
+        {
+          "sourceId": "bw-season",
+          "locator": ""
+        },
+        {
+          "sourceId": "bw-strategy",
+          "locator": ""
+        }
+      ],
+      "verification": "official"
+    },
+    {
+      "id": "s2:mechanic:幕后茶歇",
+      "name": "幕后茶歇",
+      "summary": "部分奇遇触发的奖励节点。可以与伙伴互动获取帮助，同时有机会休息回血。",
+      "properties": {
+        "类型": "节点"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-mission",
+          "locator": "试用货币战争新系统"
+        },
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 全新赛季"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ],
+      "locator": "试用货币战争新系统",
+      "verification": "official",
+      "relations": []
+    },
+    {
+      "id": "s2:mechanic:局内攻略与追踪",
+      "name": "局内攻略与追踪",
+      "summary": "攻略与追踪功能可标记当前要凑的羁绊，以及指定员工的装备，相关操作也列入创业指南。",
+      "properties": {
+        "类型": "辅助功能"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-season",
+          "locator": "创业指南"
+        }
+      ],
+      "locator": "创业指南"
+    },
+    {
+      "id": "s2:mechanic:招募与备战",
+      "name": "招募与备战",
+      "summary": "从商店用金币购入员工，利用备战席暂存员工，后续可合成、上阵或出售。",
+      "properties": {
+        "类型": "经济"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-start",
+          "locator": "角色招募规则"
+        }
+      ],
+      "locator": "角色招募规则"
+    },
+    {
+      "id": "s2:star:同名员工升星",
+      "name": "同名员工升星",
+      "summary": "通用合成规则为三个同名、同星员工合成高一星的员工。用一星员工合成三星通常共需九个；个别单位和光环另有升星条件。",
+      "properties": {
+        "一星合二星数量": 3,
+        "二星合三星数量": 3,
+        "三星所需一星数量": 9
+      },
+      "sources": [
+        {
+          "sourceId": "bw-start",
+          "locator": "角色招募规则"
+        }
+      ],
+      "locator": "角色招募规则",
+      "relations": [
+        {
+          "targetId": "s2:star:星神★阿哈",
+          "type": "例外"
+        },
+        {
+          "targetId": "s2:aura:一瞬提拔",
+          "type": "临时升星"
+        },
+        {
+          "targetId": "s2:aura:双数跃迁",
+          "type": "临时升星"
+        }
+      ]
+    },
+    {
+      "id": "s2:star:星魂与星级",
+      "name": "星魂与星级",
+      "summary": "角色的局内合成星级和星魂要分别查。角色专页可核对技能倍率和不同星级效果，星魂记录应保留触发条件与序号。",
+      "properties": {
+        "类型": "术语"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-start",
+          "locator": "全新角色玩法能力"
+        }
+      ],
+      "locator": "全新角色玩法能力"
+    },
+    {
+      "id": "s2:star:星神★阿哈",
+      "name": "星神★阿哈",
+      "summary": "阿哈的费用按幻月机制从 4 费进阶至 5 费、7 费。升格至 7 费后才开放局内星级提升。",
+      "properties": {
+        "待核字段": null,
+        "费用阶梯": [
+          4,
+          5,
+          7
+        ],
+        "可开始升星费用": 7
+      },
+      "sources": [
+        {
+          "sourceId": "bw-bond-幻乐之主",
+          "locator": ""
+        }
+      ],
+      "verification": "community",
+      "relations": [
+        {
+          "targetId": "s2:bond:幻乐之主",
+          "type": "升格条件"
+        }
+      ]
+    },
+    {
+      "id": "s2:empowerment:星神★阿哈",
+      "name": "星神★阿哈",
+      "summary": "重复招聘阿哈会恢复幻月之力并逐步升至 5 费；幻月游戏和欢愉员工帮助祂进一步升至 7 费。",
+      "properties": {
+        "待核字段": "各星级技能数值与神迹奖池",
+        "赋能类型": "商店神迹",
+        "费用阶梯": [
+          4,
+          5,
+          7
+        ],
+        "触发": [
+          "重复招聘星神★阿哈",
+          "幻月游戏／欢愉"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "bw-bond-幻乐之主",
+          "locator": ""
+        },
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 员工重制"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ],
+      "verification": "official",
+      "relations": [
+        {
+          "targetId": "s2:bond:幻乐之主",
+          "type": "专属羁绊"
+        }
+      ]
+    },
+    {
+      "id": "s2:empowerment:刻律德菈",
+      "name": "刻律德菈",
+      "summary": "后台复制指定技能并让持有者获得额外攻击能力。连击羁绊的原有成员可将普攻纳入复制范围。",
+      "properties": {
+        "待核字段": "星魂条目与相互作用",
+        "基础速度": 106,
+        "充能上限": 8,
+        "初始充能": 0,
+        "赋能名称": "王命即法"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-character-刻律德菈",
+          "locator": "入画奇航"
+        }
+      ],
+      "verification": "community",
+      "locator": "入画奇航",
+      "facts": [
+        {
+          "label": "行动速度倍率",
+          "value": "160%／200%／240%／280%",
+          "sourceId": "bw-character-刻律德菈",
+          "locator": "入画奇航"
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:bond:连击",
+          "type": "受益羁绊"
+        }
+      ]
+    },
+    {
+      "id": "s2:bond:幻乐之主",
+      "name": "幻乐之主",
+      "summary": "阿哈专属。进入节点时升级部分商店员工的费用，且随阿哈进阶提升道具与神迹品质。",
+      "properties": {
+        "分档": [
+          "4 费：升级 1 名商店员工，解锁神迹",
+          "5 费：升级 2 名商店员工",
+          "7 费：可升星，神迹增强"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "bw-bond-幻乐之主",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:character:星神★阿哈",
+          "type": "专属员工"
+        }
+      ]
+    },
+    {
+      "id": "s2:bond:千星商会",
+      "name": "千星商会",
+      "summary": "以三星成员数解锁奖励档位，逐步开放刷新经验、免费刷新、千星宝库和 VIP 权限。成员全达三星时，商店会随机出现升星员工，仍按一星标价。",
+      "properties": {
+        "分档": [
+          "1 人：花金币刷新获得 1 经验"
+        ],
+        "一至四星加成倍数": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "计数条件": "三星千星商会员工",
+        "额外奖励": [
+          "千星宝库",
+          "VIP 特权赋予卡"
+        ],
+        "待核字段": "完整阈值、各档价目与星级概率"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-bond-千星商会",
+          "locator": ""
+        },
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        },
+        {
+          "sourceId": "guide",
+          "locator": ""
+        },
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 羁绊展示"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ],
+      "locator": "入画奇航",
+      "facts": [
+        {
+          "label": "单个一星商会员工的两项基础幸运属性加成",
+          "value": "幸运一击率 2%，幸运一击伤害 2%",
+          "sourceId": "bw-bond-千星商会",
+          "locator": ""
+        }
+      ],
+      "verification": "official",
+      "relations": []
+    },
+    {
+      "id": "s2:bond:幻月游戏",
+      "name": "幻月游戏",
+      "summary": "每局的幻月游戏规则可能不同，需按当局效果选择构筑。",
+      "properties": {
+        "待核字段": "完整规则池、触发档位与权重"
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        }
+      ],
+      "verification": "official",
+      "relations": [
+        {
+          "targetId": "s2:equipment:幻月游戏卡带",
+          "type": "相关道具"
+        },
+        {
+          "targetId": "s2:bond:幻乐之主",
+          "type": "联动羁绊"
+        }
+      ]
+    },
+    {
+      "id": "s2:bond:持续伤害",
+      "name": "持续伤害",
+      "summary": "羁绊召唤深红荆棘，对全体敌人施加并结算持续伤害。己方在行动中施加持续伤害时可提高荆棘的结算倍率并为其拉条。",
+      "properties": {
+        "触发档位": [
+          3,
+          5,
+          7,
+          9
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "bw-bond-持续伤害",
+          "locator": "入画奇航"
+        }
+      ],
+      "locator": "入画奇航",
+      "facts": [
+        {
+          "label": "9 人档",
+          "value": {
+            "持续伤害增幅": "180%",
+            "荆棘速度": 500,
+            "荆棘基础伤害倍率": "2000%",
+            "荆棘结算倍率": "600%"
+          },
+          "sourceId": "bw-bond-持续伤害",
+          "locator": "入画奇航"
+        }
+      ]
+    },
+    {
+      "id": "s2:bond:星核猎手",
+      "name": "星核猎手",
+      "summary": "围绕携带装备最多的队员成为猎星人来构筑，其他成员围绕剧本与队伍增益协同。",
+      "properties": {
+        "待核字段": "各档剧本装备及特殊条件"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-bond-星核猎手",
+          "locator": "入画奇航"
+        }
+      ],
+      "locator": "入画奇航"
+    },
+    {
+      "id": "s2:equipment:反螺旋舞步",
+      "name": "反螺旋舞步",
+      "summary": "普攻或战技后累积伤害增幅，每次叠加 5%。",
+      "properties": {
+        "合成": [
+          "生命之花",
+          "轮滑鞋"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "bw-equipment",
+          "locator": "入画奇航"
+        }
+      ],
+      "locator": "入画奇航"
+    },
+    {
+      "id": "s2:equipment:星航履",
+      "name": "星航履",
+      "summary": "装备者每回合开始固定恢复最大能量的 10%。",
+      "properties": {
+        "合成": [
+          "光能电池",
+          "轮滑鞋"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "bw-equipment",
+          "locator": "入画奇航"
+        }
+      ],
+      "locator": "入画奇航"
+    },
+    {
+      "id": "s2:environment:连击概念股",
+      "name": "连击概念股",
+      "summary": "赛季引导中出现的连击投资环境。教学确认可选；正式对局的初始员工、装备及概率仍需核对。",
+      "properties": {
+        "类型": "概念股",
+        "赛季归属": "S2 教学确认"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-mission",
+          "locator": "试用货币战争新系统"
+        }
+      ],
+      "locator": "试用货币战争新系统",
+      "relations": [
+        {
+          "targetId": "s2:bond:连击",
+          "type": "开局羁绊"
+        }
+      ]
+    },
+    {
+      "id": "s2:environment:光环采购",
+      "name": "光环采购",
+      "summary": "每次刷新主角光环的金币成本固定为 1，并获得 6 次免费光环刷新。",
+      "properties": {
+        "类型": "经济环境",
+        "刷新金币成本": 1,
+        "免费刷新次数": 6
+      },
+      "sources": [
+        {
+          "sourceId": "bw-environment",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:aura:主角光环选择规则",
+          "type": "修改规则"
+        }
+      ]
+    },
+    {
+      "id": "s2:environment:提前登场",
+      "name": "提前登场",
+      "summary": "把两个位面的主角光环选择时间提前至节点 1-6、2-4。",
+      "properties": {
+        "类型": "赛季环境",
+        "选择节点": [
+          "1-6",
+          "2-4"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "bw-environment",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:aura:主角光环选择规则",
+          "type": "修改规则"
+        }
+      ]
+    },
+    {
+      "id": "s2:companion:奇遇规则",
+      "name": "奇遇规则",
+      "summary": "每局开场随机揭晓一位绒绒号伙伴。各伙伴有不同的效果倾向，包括装备供给、经济和节点变化。",
+      "properties": {
+        "类型": "系统规则",
+        "每局开场伙伴数": 1
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        }
+      ],
+      "verification": "official",
+      "relations": [
+        {
+          "targetId": "s2:companion:绷带猫",
+          "type": "引导实例"
+        },
+        {
+          "targetId": "s2:mechanic:幕后茶歇",
+          "type": "相关节点"
+        }
+      ]
+    },
+    {
+      "id": "s2:companion:绷带猫",
+      "name": "绷带猫",
+      "summary": "引导局展示绷带猫在补给节点提供武装箱。进入奇遇对应位面后揭晓效果。",
+      "properties": {
+        "类型": "装备倾向",
+        "公开实例": "补给节点的武装箱"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-mission",
+          "locator": "试用货币战争新系统"
+        }
+      ],
+      "locator": "试用货币战争新系统"
+    },
+    {
+      "id": "s2:aura:主角光环选择规则",
+      "name": "主角光环选择规则",
+      "summary": "在第一、第二位面的首领战前，各可指定一名在场员工为主角。光环可以强化员工、增加羁绊计数或提供资源。",
+      "properties": {
+        "类型": "系统规则",
+        "选择位面": [
+          1,
+          2
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        },
+        {
+          "sourceId": "official-show",
+          "locator": ""
+        }
+      ],
+      "verification": "official"
+    },
+    {
+      "id": "s2:talent:赛季优势布局",
+      "name": "赛季优势布局",
+      "summary": "换季时重置赛季布局。本季结算可获得幻乐晶球，用于激活赛季节点。条目中的连线可用来浏览相邻节点，实际激活条件以游戏内布局为准。",
+      "properties": {
+        "类型": "赛季天赋",
+        "解锁资源": "幻乐晶球"
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        }
+      ],
+      "verification": "official"
+    },
+    {
+      "id": "s2:talent:常驻优势布局",
+      "name": "常驻优势布局",
+      "summary": "换季时保留常驻优势与已解锁节点。下列成本来自 4.7 常驻配置，当前游戏界面的付款资源和显示成本仍待核对。",
+      "properties": {
+        "类型": "常驻天赋"
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        }
+      ],
+      "verification": "official"
+    },
+    {
+      "id": "s2:talent:主角重选",
+      "name": "主角重选",
+      "summary": "社区实测显示，标准博弈进入第二位面后可获得一次重选机会，可通过伙伴图标操作。",
+      "properties": {
+        "类型": "赛季天赋",
+        "触发位面": 2,
+        "重选次数": 1,
+        "实测模式": "标准博弈"
+      },
+      "sources": [
+        {
+          "sourceId": "talent-client",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:aura:主角光环选择规则",
+          "type": "相关系统"
+        }
+      ]
+    },
+    {
+      "id": "s2:talent:合金大师",
+      "name": "合金大师",
+      "verification": "client",
+      "relations": [
+        {"targetId": "s2:equipment:冶金炉", "type": "发放道具"},
+        {"targetId": "s2:equipment:拆装扳手", "type": "发放道具"}
+      ]
+    },
+    {
+      "id": "s2:rank:标准博弈",
+      "name": "标准博弈",
+      "summary": "常规赛季对局模式，可获得晋升点，也用于部分羁绊链路挑战。",
+      "properties": {
+        "类型": "模式"
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        },
+        {
+          "sourceId": "bw-season",
+          "locator": "羁绊链路"
+        }
+      ],
+      "verification": "official"
+    },
+    {
+      "id": "s2:rank:超频博弈",
+      "name": "超频博弈",
+      "summary": "与标准博弈并列的对局模式。首次通关的额外晋升点适用范围见赛季公告。",
+      "properties": {
+        "类型": "模式"
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        }
+      ],
+      "verification": "official"
+    },
+    {
+      "id": "s2:rank:黑铁",
+      "name": "黑铁",
+      "summary": "细分晋级要求与职级效果待逐档核对。",
+      "properties": {
+        "类型": "赛季职级",
+        "图鉴序位": 1
+      },
+      "sources": [
+        {
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ],
+      "locator": "职级奖励",
+      "facts": [
+        {
+          "label": "首晋奖励",
+          "value": {
+            "晋升点": 500,
+            "遗失晶块": 6
+          },
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ]
+    },
+    {
+      "id": "s2:rank:青铜",
+      "name": "青铜",
+      "summary": "细分晋级要求与职级效果待逐档核对。",
+      "properties": {
+        "类型": "赛季职级",
+        "图鉴序位": 2
+      },
+      "sources": [
+        {
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ],
+      "locator": "职级奖励",
+      "facts": [
+        {
+          "label": "首晋奖励",
+          "value": {
+            "晋升点": 500,
+            "遗失晶块": 6
+          },
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ]
+    },
+    {
+      "id": "s2:rank:翠钢",
+      "name": "翠钢",
+      "summary": "细分晋级要求与职级效果待逐档核对。",
+      "properties": {
+        "类型": "赛季职级",
+        "图鉴序位": 3
+      },
+      "sources": [
+        {
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ],
+      "locator": "职级奖励",
+      "facts": [
+        {
+          "label": "首晋奖励",
+          "value": {
+            "晋升点": 500,
+            "星琼": 50
+          },
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ]
+    },
+    {
+      "id": "s2:rank:钴银",
+      "name": "钴银",
+      "summary": "细分晋级要求与职级效果待逐档核对。",
+      "properties": {
+        "类型": "赛季职级",
+        "图鉴序位": 4
+      },
+      "sources": [
+        {
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ],
+      "locator": "职级奖励",
+      "facts": [
+        {
+          "label": "首晋奖励",
+          "value": {
+            "晋升点": 500,
+            "星琼": 50
+          },
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ]
+    },
+    {
+      "id": "s2:rank:冰肽",
+      "name": "冰肽",
+      "summary": "细分晋级要求与职级效果待逐档核对。",
+      "properties": {
+        "类型": "赛季职级",
+        "图鉴序位": 5
+      },
+      "sources": [
+        {
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ],
+      "locator": "职级奖励",
+      "facts": [
+        {
+          "label": "首晋奖励",
+          "value": {
+            "晋升点": 1000,
+            "星琼": 100
+          },
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ]
+    },
+    {
+      "id": "s2:rank:紫金",
+      "name": "紫金",
+      "summary": "细分晋级要求与职级效果待逐档核对。",
+      "properties": {
+        "类型": "赛季职级",
+        "图鉴序位": 6
+      },
+      "sources": [
+        {
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ],
+      "locator": "职级奖励",
+      "facts": [
+        {
+          "label": "首晋奖励",
+          "value": {
+            "晋升点": 1000,
+            "星琼": 100
+          },
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ]
+    },
+    {
+      "id": "s2:rank:投资大师",
+      "name": "投资大师",
+      "summary": "细分晋级要求与职级效果待逐档核对。",
+      "properties": {
+        "类型": "赛季职级",
+        "图鉴序位": 7
+      },
+      "sources": [
+        {
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ],
+      "locator": "职级奖励",
+      "facts": [
+        {
+          "label": "首晋奖励",
+          "value": {
+            "晋升点": 1000,
+            "星琼": 100
+          },
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ]
+    },
+    {
+      "id": "s2:rank:资本帝王",
+      "name": "资本帝王",
+      "summary": "细分晋级要求与职级效果待逐档核对。",
+      "properties": {
+        "类型": "赛季职级",
+        "图鉴序位": 8
+      },
+      "sources": [
+        {
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ],
+      "locator": "职级奖励",
+      "facts": [
+        {
+          "label": "首晋奖励",
+          "value": {
+            "晋升点": 1000,
+            "星琼": 100
+          },
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ]
+    },
+    {
+      "id": "s2:rank:财富造物主",
+      "name": "财富造物主",
+      "summary": "细分晋级要求与职级效果待逐档核对。",
+      "properties": {
+        "类型": "赛季职级",
+        "图鉴序位": 9
+      },
+      "sources": [
+        {
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ],
+      "locator": "职级奖励",
+      "facts": [
+        {
+          "label": "首晋奖励",
+          "value": {
+            "晋升点": 1000,
+            "星琼": 100,
+            "入画奇航纪念奖杯": 1
+          },
+          "sourceId": "bw-season",
+          "locator": "职级奖励"
+        }
+      ]
+    },
+    {
+      "id": "s2:reward:赛季奖励预览",
+      "name": "赛季奖励预览",
+      "summary": "官方列出游玩可获得的主要奖励，具体档位见各奖励系统。",
+      "properties": {
+        "类型": "官方预览"
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        }
+      ],
+      "verification": "official",
+      "facts": [
+        {
+          "label": "公开预览",
+          "value": {
+            "星琼": 4000,
+            "变量骰子": 2,
+            "自塑尘脂": 2,
+            "命运的足迹": 3
+          },
+          "sourceId": "official-data",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "s2:reward:周期积分与首次通关",
+      "name": "周期积分与首次通关",
+      "summary": "官方赛季公告写每周一 04:00（服务器时间）重置积分，并奖励每周首次通关。BWIKI 的 S2 页标注为双周；当前客户端周期待核。",
+      "properties": {
+        "类型": "机制"
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        },
+        {
+          "sourceId": "official-data",
+          "locator": ""
+        },
+        {
+          "sourceId": "bw-season",
+          "locator": "积分奖励"
+        }
+      ],
+      "verification": "mixed"
+    },
+    {
+      "id": "s2:reward:晋升等级",
+      "name": "晋升等级",
+      "summary": "对局结算获得晋升点，积累后提升晋升等级并领取相应奖励。",
+      "properties": {
+        "类型": "机制"
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        }
+      ],
+      "verification": "official"
+    },
+    {
+      "id": "s2:reward:图鉴收集",
+      "name": "图鉴收集",
+      "summary": "奇遇伙伴、主角光环、投资环境、投资策略四种图鉴均有收集奖励。",
+      "properties": {
+        "类型": "机制"
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        }
+      ],
+      "verification": "official"
+    },
+    {
+      "id": "s2:reward:预期收益",
+      "name": "预期收益",
+      "summary": "完成赛季面板所要求的指定目标领取奖励。",
+      "properties": {
+        "类型": "机制"
+      },
+      "sources": [
+        {
+          "sourceId": "official-cn",
+          "locator": ""
+        }
+      ],
+      "verification": "official"
+    },
+    {
+      "id": "s2:mission:货币战争•入画奇航",
+      "name": "货币战争•入画奇航",
+      "summary": "在匹诺康尼朝露公馆与真珠推进委托并试用货币战争新系统。教学涵盖奇遇伙伴、投资环境、主角光环和幕后茶歇。",
+      "properties": {
+        "类型": "引导任务",
+        "地区": "匹诺康尼 · 朝露公馆",
+        "主要人物": [
+          "真珠",
+          "翡翠",
+          "星神★阿哈"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "bw-mission",
+          "locator": "任务相关"
+        }
+      ],
+      "locator": "任务相关",
+      "relations": [
+        {
+          "targetId": "s2:companion:绷带猫",
+          "type": "引导奇遇"
+        },
+        {
+          "targetId": "s2:environment:连击概念股",
+          "type": "引导环境"
+        }
+      ]
+    },
+    {
+      "id": "s2:mission:主角光环羁绊挑战",
+      "name": "主角光环羁绊挑战",
+      "summary": "通关时达成主角光环提供的羁绊，可尝试从师、连携追击或星狩誓言。",
+      "properties": {
+        "类型": "常规挑战"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-season",
+          "locator": "预期收益"
+        }
+      ],
+      "locator": "预期收益",
+      "relations": [
+        {
+          "targetId": "s2:aura:从师",
+          "type": "可用光环"
+        },
+        {
+          "targetId": "s2:aura:连携追击",
+          "type": "可用光环"
+        },
+        {
+          "targetId": "s2:aura:星狩誓言",
+          "type": "可用光环"
+        }
+      ]
+    },
+    {
+      "id": "s2:patch:4.7 · 11 月 12 日修复",
+      "name": "4.7 · 11 月 12 日修复",
+      "summary": "修复冶金炉作用于坍缩奇点异常，以及刃在特定情况下战斗流程异常。",
+      "properties": {
+        "日期": "2026-11-12"
+      },
+      "sources": [
+        {
+          "sourceId": "patch-archive",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:equipment:坍缩奇点",
+          "type": "修复对象"
+        },
+        {
+          "targetId": "s2:character:刃",
+          "type": "修复对象"
+        }
+      ]
+    },
+    {
+      "id": "s2:patch:4.7 · 11 月 13 日修复",
+      "name": "4.7 · 11 月 13 日修复",
+      "summary": "修复错误提示已在战斗、部分阿哈装备失效、克拉拉强化界面、雪衣终结技、不死途战斗进度以及千星商会的部分异常。",
+      "properties": {
+        "日期": "2026-11-13"
+      },
+      "sources": [
+        {
+          "sourceId": "patch-archive",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:character:克拉拉",
+          "type": "修复对象"
+        },
+        {
+          "targetId": "s2:character:雪衣",
+          "type": "修复对象"
+        },
+        {
+          "targetId": "s2:character:不死途",
+          "type": "修复对象"
+        },
+        {
+          "targetId": "s2:bond:千星商会",
+          "type": "修复对象"
+        }
+      ]
+    },
+    {
+      "id": "s2:patch:4.7 · 11 月 18 日修复",
+      "name": "4.7 · 11 月 18 日修复",
+      "summary": "修复创业指南进度、装备过多卡顿、刃的生命值、藿藿等员工的关卡校验以及梦境交织的服务器交互问题。超出持有装备上限后，无法取得新装备。",
+      "properties": {
+        "日期": "2026-11-18",
+        "装备持有上限": "公告未给具体数值"
+      },
+      "sources": [
+        {
+          "sourceId": "patch-archive",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:bond:梦境交织",
+          "type": "修复对象"
+        },
+        {
+          "targetId": "s2:character:刃",
+          "type": "修复对象"
+        }
+      ]
+    },
+    {
+      "id": "s2:empowerment:白厄",
+      "name": "白厄",
+      "summary": "在备战时把队友拖给白厄，可转为薪火强化他。进战后召唤的盗火行者能取得挑战进度，并触发灭世结束战斗。",
+      "properties": {
+        "待核字段": "薪火换算与伤害档位",
+        "阶段": [
+          "备战",
+          "战斗"
+        ]
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 员工重制"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:bond:盗火行者",
+          "type": "专属羁绊"
+        }
+      ]
+    },
+    {
+      "id": "s2:empowerment:雪衣",
+      "name": "雪衣",
+      "summary": "终结技可锁住倒计时与敌方主动行动。友方攻击即使未削韧也会给其追击充能，成功削韧另有额外充能，追击段数增多。",
+      "properties": {
+        "待核字段": "锁定时长、充能和段数"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 员工重制"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "s2:empowerment:克拉拉",
+      "name": "克拉拉",
+      "summary": "每走过两个新节点可改装一次史瓦罗。改装方向有多个，每次改装额外增加伤害。",
+      "properties": {
+        "改装间隔节点数": 2,
+        "待核字段": "完整改装池与倍率"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 员工重制"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:bond:机心巧匠",
+          "type": "专属羁绊"
+        }
+      ]
+    },
+    {
+      "id": "s2:empowerment:丹恒•饮月",
+      "name": "丹恒•饮月",
+      "summary": "可在召唤、连击、治疗、反击中任选其一加入，解锁对应赋能。饮月可召出同星腾荒，后者复制装备且可穿戴件数随星级增加。两者行动为双龙吟充能，充满后对全敌攻击并给前台提供护盾。",
+      "properties": {
+        "可选羁绊": [
+          "召唤",
+          "连击",
+          "治疗",
+          "反击"
+        ],
+        "待核字段": "各档装备件数、伤害与充能"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 员工重制"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:bond:双龙吟",
+          "type": "专属机制"
+        },
+        {
+          "targetId": "s2:character:丹恒•腾荒",
+          "type": "召唤员工"
+        }
+      ]
+    },
+    {
+      "id": "s2:star:丹恒•饮月",
+      "name": "丹恒•饮月",
+      "summary": "召出的丹恒•腾荒与饮月同星，且腾荒可复制的装备数量随星级增加。",
+      "properties": {
+        "待核字段": "各星级装备容量与倍率"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 员工重制"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "s2:empowerment:翡翠",
+      "name": "翡翠",
+      "summary": "解锁黑市，可不限次买招牌商品，另有在随机节点轮换的商品。进战后指定前台收债人，收债人攻击给翡翠充能。",
+      "properties": {
+        "待核字段": "黑市商品、价格与充能阈值"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 员工重制"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:bond:黑市主理人",
+          "type": "专属羁绊"
+        },
+        {
+          "targetId": "s2:bond:千星商会",
+          "type": "阵营羁绊"
+        }
+      ]
+    },
+    {
+      "id": "s2:empowerment:风堇",
+      "name": "风堇",
+      "summary": "前台队友生命较低时自动治疗，终结技可补回触发次数。风堇同时提高队伍的速度增幅。",
+      "properties": {
+        "待核字段": "血线、治疗次数与速度增幅"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 员工重制"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "s2:empowerment:希露瓦",
+      "name": "希露瓦",
+      "summary": "战技增加落雷、施加可叠加的持续伤害，并增加下一次战技落雷数量。终结技结算全体敌人身上累积的持续伤害。",
+      "properties": {
+        "待核字段": "落雷数量、叠层与星级倍率"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 员工重制"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:bond:持续伤害",
+          "type": "生效羁绊"
+        }
+      ]
+    },
+    {
+      "id": "s2:bond:云上五骁",
+      "name": "云上五骁",
+      "summary": "五骁连携作为羁绊召唤机制，行动时攻击所有敌人。",
+      "properties": {
+        "待核字段": "完整分档与倍率"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 羁绊展示"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "s2:bond:梦境交织",
+      "name": "梦境交织",
+      "summary": "从梦境交织成员挑选两人共舞，在战斗中协同发起攻击。",
+      "properties": {
+        "共舞员工数": 2,
+        "待核字段": "搭档组合和逐档效果"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 羁绊展示"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "s2:bond:奇兽花园",
+      "name": "奇兽花园",
+      "summary": "招聘奇美拉可给全队施加各种增益；奇美拉也会编成小队参与攻击。",
+      "properties": {
+        "待核字段": "奇美拉种类、招聘成本与全部效果"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 羁绊展示"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "s2:bond:追击",
+      "name": "追击",
+      "summary": "敌方受伤后积攒 KO 值，高于其当前生命值时，会直接触发斩杀。",
+      "properties": {
+        "待核字段": "各档阈值、KO 累积、免疫范围"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 羁绊展示"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "s2:bond:开拓银轨",
+      "name": "开拓银轨",
+      "summary": "积攒开拓力后，可前往专属商店买员工或道具。消耗开拓力达到要求后可请帕姆王参战。",
+      "properties": {
+        "资源": "开拓力",
+        "待核字段": "帕姆王解锁花费和商店库存"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 羁绊展示"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "s2:character:帕姆王",
+          "type": "羁绊召唤"
+        }
+      ]
+    },
+    {
+      "id": "s2:bond:反击",
+      "name": "反击",
+      "summary": "前台反击成员中装备最多者成为反击王，吸引更多攻击并发动反伤。充能后，攻击可让最大生命最高的敌方立即行动。",
+      "properties": {
+        "关键单位": "反击王",
+        "待核字段": "充能阈值、各档倍率与同装平局"
+      },
+      "verification": "official",
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": "专题 · 羁绊展示"
+        },
+        {
+          "sourceId": "official-portal-data",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "s2:rank:赛季初始职级",
+      "name": "赛季初始职级",
+      "summary": "赛季引导会根据上一赛季的表现指定初始职级。具体职级映射待回游戏核对。",
+      "properties": {
+        "类型": "换季"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-mission",
+          "locator": "试用货币战争新系统"
+        }
+      ]
+    },
+    {
+      "id": "s2:character:帕姆王",
+      "name": "帕姆王",
+      "summary": "开拓银轨羁绊在消耗规定数量的开拓力后可解锁帕姆王参战。",
+      "properties": {
+        "类型": "羁绊解锁单位",
+        "名册说明": "社区员工表单列，官方员工总数为 60。"
+      },
+      "sources": [
+        {
+          "sourceId": "official-portal",
+          "locator": ""
+        }
+      ],
+      "verification": "official",
+      "relations": [
+        {
+          "targetId": "s2:bond:开拓银轨",
+          "type": "解锁来源"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:仙舟舰队星徽",
+      "name": "仙舟舰队星徽",
+      "summary": "是 仙舟舰队 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L880"
+        }
+      ],
+      "locator": "表行 L880",
+      "relations": [
+        {
+          "targetId": "s2:bond:仙舟舰队",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:仙舟舰队星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:奇兽花园星徽",
+      "name": "奇兽花园星徽",
+      "summary": "是 奇兽花园 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L881"
+        }
+      ],
+      "locator": "表行 L881",
+      "relations": [
+        {
+          "targetId": "s2:bond:奇兽花园",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:奇兽花园星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:幻月游戏星徽",
+      "name": "幻月游戏星徽",
+      "summary": "是 幻月游戏 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L882"
+        }
+      ],
+      "locator": "表行 L882",
+      "relations": [
+        {
+          "targetId": "s2:bond:幻月游戏",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:幻月游戏星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:星间旅人星徽",
+      "name": "星间旅人星徽",
+      "summary": "是 星间旅人 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L883"
+        }
+      ],
+      "locator": "表行 L883",
+      "relations": [
+        {
+          "targetId": "s2:bond:星间旅人",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:星间旅人星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:开拓银轨星徽",
+      "name": "开拓银轨星徽",
+      "summary": "是 开拓银轨 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L884"
+        }
+      ],
+      "locator": "表行 L884",
+      "relations": [
+        {
+          "targetId": "s2:bond:开拓银轨",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:开拓银轨星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:星核猎手星徽",
+      "name": "星核猎手星徽",
+      "summary": "是 星核猎手 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L885"
+        }
+      ],
+      "locator": "表行 L885",
+      "relations": [
+        {
+          "targetId": "s2:bond:星核猎手",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:星核猎手星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:小小巨人星徽",
+      "name": "小小巨人星徽",
+      "summary": "是 小小巨人 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L886"
+        }
+      ],
+      "locator": "表行 L886",
+      "relations": [
+        {
+          "targetId": "s2:bond:小小巨人",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:小小巨人星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:梦境交织星徽",
+      "name": "梦境交织星徽",
+      "summary": "是 梦境交织 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L887"
+        }
+      ],
+      "locator": "表行 L887",
+      "relations": [
+        {
+          "targetId": "s2:bond:梦境交织",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:梦境交织星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:黄金大饭店星徽",
+      "name": "黄金大饭店星徽",
+      "summary": "是 黄金大饭店 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L888"
+        }
+      ],
+      "locator": "表行 L888",
+      "relations": [
+        {
+          "targetId": "s2:bond:黄金大饭店",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:黄金大饭店星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:追击星徽",
+      "name": "追击星徽",
+      "summary": "是 追击 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L889"
+        }
+      ],
+      "locator": "表行 L889",
+      "relations": [
+        {
+          "targetId": "s2:bond:追击",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:追击星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:持续伤害星徽",
+      "name": "持续伤害星徽",
+      "summary": "是 持续伤害 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L890"
+        }
+      ],
+      "locator": "表行 L890",
+      "relations": [
+        {
+          "targetId": "s2:bond:持续伤害",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:持续伤害星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:群攻星徽",
+      "name": "群攻星徽",
+      "summary": "是 群攻 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L891"
+        }
+      ],
+      "locator": "表行 L891",
+      "relations": [
+        {
+          "targetId": "s2:bond:群攻",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:群攻星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:连击星徽",
+      "name": "连击星徽",
+      "summary": "是 连击 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L892"
+        }
+      ],
+      "locator": "表行 L892",
+      "relations": [
+        {
+          "targetId": "s2:bond:连击",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:连击星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:击破星徽",
+      "name": "击破星徽",
+      "summary": "是 击破 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L893"
+        }
+      ],
+      "locator": "表行 L893",
+      "relations": [
+        {
+          "targetId": "s2:bond:击破",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:击破星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:召唤星徽",
+      "name": "召唤星徽",
+      "summary": "是 召唤 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L894"
+        }
+      ],
+      "locator": "表行 L894",
+      "relations": [
+        {
+          "targetId": "s2:bond:召唤",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:召唤星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:欢愉星徽",
+      "name": "欢愉星徽",
+      "summary": "是 欢愉 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L895"
+        }
+      ],
+      "locator": "表行 L895",
+      "relations": [
+        {
+          "targetId": "s2:bond:欢愉",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:欢愉星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:反击星徽",
+      "name": "反击星徽",
+      "summary": "是 反击 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L896"
+        }
+      ],
+      "locator": "表行 L896",
+      "relations": [
+        {
+          "targetId": "s2:bond:反击",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:反击星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:能量星徽",
+      "name": "能量星徽",
+      "summary": "是 能量 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L897"
+        }
+      ],
+      "locator": "表行 L897",
+      "relations": [
+        {
+          "targetId": "s2:bond:能量",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:能量星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:治疗星徽",
+      "name": "治疗星徽",
+      "summary": "是 治疗 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L898"
+        }
+      ],
+      "locator": "表行 L898",
+      "relations": [
+        {
+          "targetId": "s2:bond:治疗",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:治疗星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:equipment:守护星徽",
+      "name": "守护星徽",
+      "summary": "是 守护 羁绊的对应星徽，公开策略表列有此装备。",
+      "properties": {
+        "类型": "羁绊星徽",
+        "待核字段": "基础属性、钻石配方与特殊穿戴限制"
+      },
+      "sources": [
+        {
+          "sourceId": "bw-strategy",
+          "locator": "表行 L899"
+        }
+      ],
+      "locator": "表行 L899",
+      "relations": [
+        {
+          "targetId": "s2:bond:守护",
+          "type": "对应羁绊"
+        },
+        {
+          "targetId": "s2:strategy:守护星徽",
+          "type": "获取策略"
+        }
+      ]
+    },
+    {
+      "id": "s2:reward:创业指南/1/1/1",
+      "name": "上阵二星员工",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 1
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/1/1/2",
+      "name": "购买 4 次经验",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 1
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/1/1/3",
+      "name": "追踪两名员工的推荐装备",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 1
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/1/1/4",
+      "name": "一名员工穿戴三件进阶装备",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 1
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/1/1/5",
+      "name": "激活一项黄金品质羁绊",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 1
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/2/1/1",
+      "name": "完成进阶测试",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 2
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/2/1/2",
+      "name": "同时追踪两个羁绊",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 2
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/2/1/3",
+      "name": "追踪后合成五件进阶装备",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 2
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/2/1/4",
+      "name": "达成五连胜",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 2
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/2/1/5",
+      "name": "靠利息赚取 30 金币",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 2
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/2/1/6",
+      "name": "合成八名不同的二星员工",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 2
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/3/1/1",
+      "name": "完成一场标准博弈",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 3
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/3/1/2",
+      "name": "应用一次攻略",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 3
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/3/1/3",
+      "name": "用精密拆装扳手取装备十次",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 3
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/3/1/4",
+      "name": "为三名员工穿齐各自的推荐装备",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 3
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/3/1/5",
+      "name": "使用三个冶金炉",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 3
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/3/1/6",
+      "name": "升至 9 级",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 3
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/3/1/7",
+      "name": "以黄金或以上羁绊通关两次",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 3
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/4/1/1",
+      "name": "完成十项羁绊链路任务",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 4
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/4/1/2",
+      "name": "挑战两次难度至少 3 的遭遇",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 4
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/4/1/3",
+      "name": "穿戴两枚不同的星徽",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 4
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/4/1/4",
+      "name": "用钻石合成三件星徽或财富宝钻",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 4
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/4/1/5",
+      "name": "用特权赋予卡升级装备两次",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 4
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/4/1/6",
+      "name": "用员工或完美投影仪复制四次",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 4
+      }
+    },
+    {
+      "id": "s2:reward:创业指南/4/1/7",
+      "name": "完成一场超频博弈",
+      "properties": {
+        "类型": "创业指南",
+        "章节": 4
+      }
+    },
+    {
+      "id": "s2:strategy:双星馈赠",
+      "name": "双星馈赠",
+      "summary": "随机抽取两枚星徽。"
+    },
+    {
+      "id": "s2:strategy:人才大礼包",
+      "name": "人才大礼包",
+      "summary": "发放总费用 12 金币的员工，其中至少一名为 3 费。"
+    },
+    {
+      "id": "s2:strategy:人才大礼包+",
+      "name": "人才大礼包+",
+      "summary": "发放总费用 18 金币的员工，其中至少一名为 4 费。"
+    },
+    {
+      "id": "s2:strategy:人才大礼包++",
+      "name": "人才大礼包++",
+      "summary": "发放总费用 26 金币的员工，其中至少一名为 5 费。"
+    },
+    {
+      "id": "s2:strategy:奇美成长记",
+      "name": "奇美成长记",
+      "summary": "赠那刻夏和奇美拉投影仪。每当商店升级，获取 2 奇美能量与 6 金币。"
+    },
+    {
+      "id": "s2:strategy:舰装焕新",
+      "name": "舰装焕新",
+      "summary": "仙舟舰队有一半概率暂时把简易装备升级为特权装备，并获得一个简易武装箱。"
+    },
+    {
+      "id": "s2:strategy:幻月集结",
+      "name": "幻月集结",
+      "summary": "立即取得半数幻月游戏成员，三节点后取得剩余成员与简易武装箱。"
+    },
+    {
+      "id": "s2:strategy:全速开拓",
+      "name": "全速开拓",
+      "summary": "当前及每个位面开场获得 60 开拓力，列车伤害变为两倍。"
+    },
+    {
+      "id": "s2:strategy:全速开拓+",
+      "name": "全速开拓+",
+      "summary": "当前及每个位面开场获得 80 开拓力，列车伤害为原值 240%。"
+    },
+    {
+      "id": "s2:strategy:终结加演",
+      "name": "终结加演",
+      "summary": "能量羁绊额外激活一次终结技。取得光能电池以及 5 金币。"
+    },
+    {
+      "id": "s2:strategy:伙伴总动员",
+      "name": "伙伴总动员",
+      "summary": "取得佩佩和 12 经验。每个非员工的小队成员为召唤羁绊提供 1 召唤力。"
+    },
+    {
+      "id": "s2:strategy:愈挫愈烈",
+      "name": "愈挫愈烈",
+      "summary": "反击王每次挨打在本场叠加 5% 反伤倍率，最多 99 层。"
+    },
+    {
+      "id": "s2:strategy:跨界礼包",
+      "name": "跨界礼包",
+      "summary": "收取一枚红钻、三件随机简易装备和 5 金币。"
+    },
+    {
+      "id": "s2:strategy:人脉进阶",
+      "name": "人脉进阶",
+      "summary": "先拿随机星徽。开出两个非独立羁绊就有首份奖励，之后可用更多同时激活的羁绊换取更高奖励。"
+    },
+    {
+      "id": "s2:strategy:再议一次•金",
+      "name": "再议一次•金",
+      "summary": "获得一个简易武装箱，经过五个新节点取得一次固定三选一的黄金策略机会。"
+    },
+    {
+      "id": "s2:strategy:再议一次•彩",
+      "name": "再议一次•彩",
+      "summary": "获得一个简易武装箱和 3 金币，经过四个新节点取得一次不可刷新的棱彩策略机会。"
+    },
+    {
+      "id": "s2:strategy:星徽大使叽米",
+      "name": "星徽大使叽米",
+      "summary": "提供以星徽为主的随机奖励，具体奖池和概率待核。"
+    },
+    {
+      "id": "s2:environment:青梅牛马",
+      "name": "青梅牛马",
+      "summary": "开局取得两个实习生投影仪。首次同时拥有两名三星 1 费员工时，拿到一个完美投影仪。",
+      "properties": {
+        "类型": "升星环境",
+        "起始实习生投影仪": 2,
+        "所需三星一费员工": 2
+      },
+      "verification": "community",
+      "sources": [
+        {
+          "sourceId": "bw-environment"
+        }
+      ]
+    },
+    {
+      "id": "s2:rival:渊兽原体",
+      "name": "渊兽原体",
+      "summary": "4.7 实战攻略报告在第一位面遭遇节点遇到该首领。具体编队、血量和词缀分布待逐场核对。",
+      "properties": {
+        "类型": "遭遇首领",
+        "实战位面": 1
+      },
+      "sources": [
+        {
+          "sourceId": "guide2"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "seasonId": "s2",
+      "categoryId": "mechanic",
+      "state": "partial",
+      "scope": "基础规则、商店、节点与战斗结算",
+      "done": "商店等级、经验和刷卡基础权重已收录。伤害计算页支持前后台强度、增伤、幸运一击和平均伤害。",
+      "todo": "复核动态商店补正、节点流程与经济规则。实测击破、持续伤害、真实伤害、超额幸运及伤害舍入。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "character",
+      "state": "indexed",
+      "scope": "员工、费用、站位与羁绊",
+      "done": "61 项角色图鉴已补赛季加强、分星属性、站位和关联羁绊与装备。星神★阿哈的三种费用形态并列。",
+      "todo": "抽查少数例外角色的特殊脚本与临时状态。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "empowerment",
+      "state": "indexed",
+      "scope": "逐角色技能与赋能",
+      "done": "61 项角色赋能已收录中文说明和可解析的前后台分星倍率。有行迹等级差异的技能注明取值等级。",
+      "todo": "实测特殊技能的触发顺序、覆盖规则和属性快照。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "star",
+      "state": "indexed",
+      "scope": "逐员工升星、星魂和例外",
+      "done": "61 项角色已有分星属性。41 项已有补充星魂数值。",
+      "todo": "复核升星时的叠加与例外条件，并核对其余角色是否有单列的赛季星魂数值。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "bond",
+      "state": "indexed",
+      "scope": "阵营、流派、独立与特殊羁绊",
+      "done": "34 项羁绊已补各档激活人数、具体数值及特殊触发。",
+      "todo": "实测有额外触发条件或运行时叠加的特殊羁绊。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "equipment",
+      "state": "indexed",
+      "scope": "局内装备、特权、改件与合成",
+      "done": "176 项装备和道具已建索引，其中 164 项补有面板、效果或使用限制，另有 57 条配方。",
+      "todo": "核实其余 12 项可公开确认的具体数值，并确认隐藏或限制道具的来源。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "strategy",
+      "state": "indexed",
+      "scope": "局内投资策略",
+      "done": "298 条 S2 策略已补齐完整中文效果、数值、稀有度、出现位面、超频可用标记，以及关联羁绊、装备和员工联动。",
+      "todo": "核对游戏内未在公开配置表列出的策略池与出现权重。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "environment",
+      "state": "indexed",
+      "scope": "投资环境与图鉴状态",
+      "done": "73 条已按 S2 配置入库。另记录教学中的连击概念股及归属待核的候选。",
+      "todo": "核对每项环境对商店与节点的改动、触发限制及权重，清理归属待核项。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "companion",
+      "state": "indexed",
+      "scope": "奇遇伙伴、局内事件与茶歇",
+      "done": "已收录 12 位伙伴、70 个奇遇配置和 38 个茶歇事件与选项。",
+      "todo": "补齐选项代价、结果、触发条件、概率与剧情。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "aura",
+      "state": "indexed",
+      "scope": "主角光环完整配置索引",
+      "done": "82 项主角光环及选择规则已补齐中文效果、数值、光环标签、敌人难度提升、赋予羁绊，以及双向角色推荐关联。",
+      "todo": "核对游戏内未在公开配置表列出的触发细则与刷新池权重。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "rival",
+      "state": "partial",
+      "scope": "竞争对手编队与敌方词缀",
+      "done": "已按赛季表关联 S2 编队，并索引可见词缀。",
+      "todo": "补齐各位面和职级对应的首领与编队、敌人属性、招式、词缀池及倍率。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "talent",
+      "state": "indexed",
+      "scope": "常驻和赛季优势布局",
+      "done": "40 个赛季节点和 13 个常驻节点已补效果、数值、解锁成本、超频标记与布局连线。",
+      "todo": "进游戏复核常驻的付款资源和显示成本、布局激活限制，以及钻石装备、幸运奇遇和扑满的出现概率。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "rank",
+      "state": "partial",
+      "scope": "标准／超频、职级分段与敌方难度",
+      "done": "已收录标准和超频模式说明以及 4.7 职级、关卡倍率配置。",
+      "todo": "补齐每档职级的界面名称、进入条件、升降级门槛和敌人倍率。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "reward",
+      "state": "partial",
+      "scope": "积分、赛季进度、奖励与全目标",
+      "done": "已收录积分、图鉴、羁绊链路等部分奖励及目标。",
+      "todo": "补齐各档晋升和奖励，区分图鉴、羁绊链路、周期奖励与赛季奖励。核实游戏内周期与公告差异。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "mission",
+      "state": "partial",
+      "scope": "引导、赛季任务与成就",
+      "done": "已录入引导任务和部分赛季挑战。",
+      "todo": "补齐创业指南、预期收益、常驻及隐藏成就的达成条件与奖励。"
+    },
+    {
+      "seasonId": "s2",
+      "categoryId": "patch",
+      "state": "indexed",
+      "scope": "4.7 上线、运行版本与补丁",
+      "done": "已整理 4.7 上线及 11 月 12、13、18 日已公开修复。",
+      "todo": "继续追踪补丁、赛季截止日期及配置变化。"
+    }
+  ]
+}
